@@ -1,0 +1,1 @@
+SIMAK - Sistem Informasi Akademik Stimik Sepuluh Nopember Jayapura Papua
